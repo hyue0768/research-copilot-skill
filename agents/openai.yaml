@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Copilot"
+  short_description: "Research help for papers, reviews, and venue-fit checks."
+  default_prompt: "Use $research-copilot to find related papers from my research idea, build a literature review, or assess venue fit."
