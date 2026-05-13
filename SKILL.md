@@ -69,6 +69,9 @@ Then choose the mode:
 ## Preferred Tools
 
 - Prefer the local `deepxiv` CLI for open-access academic discovery and paper inspection.
+- In this environment, call `deepxiv` with a no-proxy wrapper by default rather than relying on ambient proxy settings:
+  `env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY -u all_proxy -u ftp_proxy deepxiv ...`
+- Do not modify global or session environment variables to achieve this; scope proxy bypass to the individual `deepxiv` command invocation.
 - Use direct-source retrieval for materials that `deepxiv` does not reliably cover, especially RFCs, Internet-Drafts, NIST documents, project specs, technical reports, and white papers.
 - Use section-level reads whenever possible to avoid loading full papers unnecessarily.
 - If `deepxiv` is unavailable or insufficient, fall back to primary sources such as arXiv, OpenReview, official project pages, official venue websites, RFC Editor, IETF Datatracker, NIST pages, and vendor or lab technical-report pages.

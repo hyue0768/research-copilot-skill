@@ -221,14 +221,17 @@ Use the smallest channel mix that covers the topic, but let the domain-specific 
 Use `deepxiv` progressively, but do not assume it is exhaustive.
 
 ```bash
-deepxiv search "<query>" --limit 20 --format json
+env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY -u all_proxy -u ftp_proxy \
+  deepxiv search "<query>" --limit 20 --format json
 ```
 
 Useful variants:
 
 ```bash
-deepxiv search "<query>" --date-from 2025-01-01 --limit 50 --format json
-deepxiv search "<query>" --categories cs.AI,cs.CL --limit 50 --format json
+env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY -u all_proxy -u ftp_proxy \
+  deepxiv search "<query>" --date-from 2025-01-01 --limit 50 --format json
+env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY -u all_proxy -u ftp_proxy \
+  deepxiv search "<query>" --categories cs.AI,cs.CL --limit 50 --format json
 ```
 
 Default heuristics:
@@ -273,7 +276,8 @@ Mandatory-channel defaults:
 For retained academic candidates:
 
 ```bash
-deepxiv paper <arxiv_id> --brief
+env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY -u all_proxy -u ftp_proxy \
+  deepxiv paper <arxiv_id> --brief
 ```
 
 Capture:
@@ -304,7 +308,8 @@ For non-paper sources, capture the analogous minimum:
 For promising academic papers:
 
 ```bash
-deepxiv paper <arxiv_id> --head
+env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY -u all_proxy -u ftp_proxy \
+  deepxiv paper <arxiv_id> --head
 ```
 
 Use this to find the highest-value sections:
@@ -319,9 +324,12 @@ For standards, reports, and white papers, locate the smallest set of sections ne
 ### Targeted section reads
 
 ```bash
-deepxiv paper <arxiv_id> --section Introduction
-deepxiv paper <arxiv_id> --section Method
-deepxiv paper <arxiv_id> --section Experiments
+env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY -u all_proxy -u ftp_proxy \
+  deepxiv paper <arxiv_id> --section Introduction
+env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY -u all_proxy -u ftp_proxy \
+  deepxiv paper <arxiv_id> --section Method
+env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY -u all_proxy -u ftp_proxy \
+  deepxiv paper <arxiv_id> --section Experiments
 ```
 
 Read at most the minimum needed to answer the user's question.
